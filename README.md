@@ -5,7 +5,7 @@ Contiene documentación, payloads y evidencias (capturas de pantalla) del labora
 
 ## Integrantes
 - Juan Fernando Bueno Torres — @JuanFer2004
-- [NOMBRE DEL SEGUNDO INTEGRANTE]
+
 
 ## Estructura
 - README.md → documentación principal
